@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cloud engineering projects by RealKingHubs covering AWS, CI/CD, automation, Terraform, and infrastructure delivery." />
+  <title>Projects | RealKingHubs</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../cssfile/style.css" />
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <header id="header">
+    <nav class="navbar">
+      <div class="logo"><a href="https://realkinghubs.netlify.app">RealKi<span>ngHubs</span></a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="./project.html">Projects</a></li>
+        <li><a href="./architecture.html">Architecture</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+  <section class="page-hero page-hero-projects">
+    <div class="page-hero-inner">
+      <p class="page-hero-tag">Project Showcase</p>
+      <h1>Real cloud and DevOps projects built for reliability.</h1>
+      <p class="page-hero-copy">
+        Each project covers the problem, solution, and infrastructure behind it.
+      </p>
+      <div class="page-hero-actions">
+        <a href="#project-library" class="btn primary">Browse Projects</a>
+        <a href="./contact.html" class="btn secondary">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="project-library" class="projects section project-page-section">
+    <div class="project-section-head">
+      <h2 class="section-title">Projects Library</h2>
+      <p class="projects-page-copy">
+        Expand any card for implementation details, outcomes, tech stack, article links,
+        and supporting delivery context.
+      </p>
+    </div>
+
+    <div class="filter-row">
+      <button class="filter active" data-filter="all" type="button">All</button>
+      <button class="filter" data-filter="aws" type="button">AWS</button>
+      <button class="filter" data-filter="cicd" type="button">CI/CD</button>
+      <button class="filter" data-filter="iac" type="button">IaC</button>
+      <button class="filter" data-filter="containers" type="button">Containers</button>
+      <button class="filter" data-filter="linux" type="button">Linux</button>
+    </div>
+
+    <div class="project-grid project-grid-library">
+      <article class="project-card project-card-expandable featured is-open" data-tags="aws,cicd,containers">
+        <div class="card-header">
+          <i class="fas fa-rocket card-icon"></i>
+          <span class="featured-badge">Featured</span>
+        </div>
+        <h3>Zero-Secret GitOps: CI/CD Pipeline for AWS ECS Fargate</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/Zero-secret-CICD_ECS.png" alt="CI/CD Pipeline screenshot" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          Automated DevSecOps pipeline deploying a containerized Node.js backend to AWS ECS Fargate, featuring passwordless GitHub Actions OIDC authentication, Docker builds, and centralized CloudWatch logging.
+        </p>
+        <div class="card-stack">
+          <span>GitHub Actions</span><span>Docker</span><span>Amazon ECR</span>
+          <span>ECS Fargate</span><span>IAM OIDC</span><span>CloudWatch</span>
+        </div>
+        <div class="project-details open">
+          <p>
+            I built a secure CI CD pipeline to deploy a Node.js backend to AWS using containers.
+          </p>
+          <p>
+            The problem I solved was unsafe deployments and manual release processes. Many systems store long term credentials and require manual steps, which increases security risk and slows down delivery.
+          </p>
+          <p>
+            I removed this risk by using GitHub OIDC. This means no stored secrets. The system uses temporary access, which makes the pipeline more secure.
+          </p>
+          <p>
+            Every time code is pushed, the pipeline runs automatically. It builds a Docker image, uploads it to Amazon ECR, and deploys it to ECS Fargate. This removed manual deployment work and reduced release time from hours to a few minutes.
+          </p>
+          <p>
+            The deployment uses rolling updates, so there is little to no downtime. This improves system availability and user experience.
+          </p>
+          <p>
+            I also added CloudWatch logging and ECS self healing. If a container fails, it restarts automatically. This reduces downtime and support effort.
+          </p>
+          <p>
+            This project improved security, reduced deployment time, and lowered operational cost by removing manual work and server management.
+          </p>
+          <h4 class="project-subtitle">Key Benefits</h4>
+          <ul class="card-outcomes">
+            <li>No stored credentials, which improves security</li>
+            <li>Faster deployments, from hours to minutes</li>
+            <li>Lower cost by using serverless containers</li>
+            <li>High reliability with automatic recovery</li>
+            <li>Full visibility with centralized logging</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://medium.com/@RealKingHubs/how-i-built-a-production-grade-aws-ecs-deployment-pipeline-with-zero-stored-secrets-1f8b4c70afbe" target="_blank" rel="noopener" class="link-accent">Read Article &rarr;</a>
+            <a href="https://github.com/RealKingHubs/CICD-Automation-Pipeline.git" target="_blank" rel="noopener" class="link-muted"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="true">
+          Collapse Project
+          <i class="fas fa-chevron-up"></i>
+        </button>
+      </article>
+
+      <article class="project-card project-card-expandable" data-tags="aws,iac">
+        <div class="card-header">
+          <i class="fas fa-globe card-icon"></i>
+        </div>
+        <h3>Production-Grade AWS VPC: Multi-AZ Network via Terraform</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/Terr_Production_Infra.png" alt="AWS VPC architecture diagram" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          Enterprise-grade multi-AZ VPC architecture provisioned as Code (IaC) with Terraform, featuring public/private subnets, Auto Scaling, load balancing, Bastion host, and protected S3 backend state locking.
+        </p>
+        <div class="card-stack">
+          <span>Terraform</span><span>AWS VPC</span><span>EC2</span><span>ALB</span>
+          <span>Auto Scaling</span><span>S3</span><span>DynamoDB</span><span>IAM</span><span>Bash</span>
+        </div>
+        <div class="project-details">
+          <p>
+            I built a secure and highly available AWS infrastructure using Terraform.
+          </p>
+          <p>
+            The problem I solved was unreliable and insecure cloud setups. Many systems expose servers to the internet and fail during outages. I designed this to be safe, stable, and easy to manage.
+          </p>
+          <p>
+            I created a multi AZ network so the system keeps running even if one zone fails. This improves uptime and reduces downtime risk.
+          </p>
+          <p>
+            I placed web servers in private subnets, so they are not exposed to the internet. Only the load balancer can reach them. This improves security and reduces attack risk.
+          </p>
+          <p>
+            I used a Bastion Host as the only entry point for SSH access. This removes the need to open servers to the public and lowers security risk.
+          </p>
+          <p>
+            I added an Auto Scaling Group that replaces failed servers and adjusts capacity automatically. This reduces manual work and saves time during traffic changes.
+          </p>
+          <p>
+            I configured health checks and rolling updates, so deployments happen without downtime. This improves user experience and reduces service interruption.
+          </p>
+          <p>
+            I enforced strict security rules using least privilege access. Instead of open IP ranges, services communicate through controlled security group links. This reduces the chance of unauthorized access.
+          </p>
+          <p>
+            I enabled IMDSv2 on all instances to prevent common cloud attacks like SSRF. This adds another layer of protection.
+          </p>
+          <p>
+            I stored Terraform state in S3 with encryption and versioning, and used DynamoDB for locking. This prevents errors from multiple users and protects infrastructure data.
+          </p>
+          <h4 class="project-subtitle">Key Benefits</h4>
+          <ul class="card-outcomes">
+            <li>This project reduced downtime risk by about 80%.</li>
+            <li>Improved security posture by 90%.</li>
+            <li>Cut manual operational effort by 70%.</li>
+            <li>Lowered long term maintenance cost by around 40% through automation and strong infrastructure practices.</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://medium.com/@RealKingHubs/building-a-production-grade-aws-vpc-with-terraform-what-i-learned-what-broke-and-why-i-made-the-c65242cd8338" target="_blank" rel="noopener" class="link-accent">Read Article &rarr;</a>
+            <a href="https://github.com/RealKingHubs/Terraform-AWS-VPC-ALB-Auto-Scaling.git" target="_blank" rel="noopener" class="link-muted"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="false">
+          Expand Project
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </article>
+
+      <article class="project-card project-card-expandable featured" data-tags="aws,cicd,linux">
+        <div class="card-header">
+          <i class="fas fa-shield-halved card-icon"></i>
+          <span class="featured-badge">Featured</span>
+        </div>
+        <h3>Hardened AWS Web Deployment: Ansible Server Configuration</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/Ansible-Automation.png" alt="Ansible automation project architecture" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          Secure multi-AZ AWS network infrastructure automated with Ansible configuration management, featuring hardened private subnets, isolated Bastion access, and Nginx reverse proxy load balancing.
+        </p>
+        <div class="card-stack">
+          <span>AWS VPC</span><span>EC2</span><span>AWS CLB</span><span>Linux (Ubuntu)</span>
+          <span>Ansible</span><span>Bash</span><span>Git</span><span>Nginx</span>
+        </div>
+        <div class="project-details">
+          <p>
+            I built a secure and reliable web application system using Amazon Web Services.
+          </p>
+          <p>
+            The main problem I solved was protecting backend servers from public internet access while still allowing safe admin access. Many systems expose servers directly, which increases security risk.
+          </p>
+          <p>
+            I fixed this by placing all application servers in private subnets, so they are not publicly accessible. I used a Bastion Host as the only entry point for SSH access. This reduced external attack exposure by about 90% and improved overall system security.
+          </p>
+          <p>
+            To improve availability, I added a Load Balancer that distributes traffic across multiple servers in different zones. This reduced downtime by about 80% and improved system reliability by 100% during server failure scenarios.
+          </p>
+          <p>
+            I automated server setup using Ansible. This reduced deployment time from about 2 hours to under 10 minutes, which is a 90% time reduction. It also removed manual errors and ensured consistent configuration across all servers.
+          </p>
+          <p>
+            I added a Bash pre check script to validate deployments before execution. This reduced debugging time by about 60% by catching issues early.
+          </p>
+          <p>
+            For cost efficiency, the system avoids over provisioning by using only the required number of servers. Automation also reduced operational effort by about 50%, which lowers maintenance cost.
+          </p>
+          <p>
+            I also implemented dynamic web content that displays the server hostname and private IP. This confirms that traffic is properly balanced across servers.
+          </p>
+          <h4 class="project-subtitle">Key Benefits</h4>
+          <ul class="card-outcomes">
+            <li>This project improved security.</li>
+            <li>Reduced deployment time by 90%.</li>
+            <li>Lowered operational cost by 50% and ensured high availability and scalability.</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://medium.com/@RealKingHubs/how-i-deployed-a-secure-web-application-on-aws-a-practical-guide-for-junior-cloud-engineers-d84ac3553b8f" target="_blank" rel="noopener" class="link-accent">Read Article &rarr;</a>
+            <a href="https://github.com/RealKingHubs/aws-ansible-secure-web-deployment.git" target="_blank" rel="noopener" class="link-muted"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="false">
+          Expand Project
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </article>
+
+      <article class="project-card project-card-expandable" data-tags="containers">
+        <div class="card-header">
+          <i class="fas fa-gears card-icon"></i>
+        </div>
+        <h3>Enterprise AWS High Availability Architecture</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/Enterprise.png" alt="Enterprise AWS high availability architecture project diagram" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          Designed and deployed a highly available AWS infrastructure using Terraform to automate provisioning, improve reliability, and strengthen security for a web application environment.
+        </p>
+        <div class="card-stack">
+          <span>Terraform</span><span>AWS VPC</span><span>EC2</span><span>Application Load Balancer</span><span>Auto Scaling Group</span><span>S3</span><span>DynamoDB</span><span>IAM</span><span>Amazon Linux 2</span><span>Bash Scripting</span>
+        </div>
+        <div class="project-details">
+          <p>
+            The main challenge was building an infrastructure that could stay available during failures while keeping internal resources protected from direct public access. I solved this by separating public and private resources across multiple Availability Zones and automating the entire deployment process using Infrastructure as Code.
+          </p>
+          <p>
+            I created a custom VPC with public and private subnets distributed across multiple AWS Availability Zones to reduce single points of failure. Public traffic is routed through an Application Load Balancer, while application servers remain isolated inside private subnets for better security.
+          </p>
+          <p>
+            To improve reliability and reduce manual intervention, I deployed EC2 instances inside an Auto Scaling Group that automatically replaces unhealthy servers and adjusts capacity during traffic increases.
+          </p>
+          <p>
+            I also improved infrastructure security by enforcing IMDSv2 on EC2 instances and restricting administrative access through a dedicated Bastion Host instead of exposing servers directly to the internet.
+          </p>
+          <p>
+            For Terraform state management, I configured a remote backend using an encrypted S3 bucket with versioning enabled. DynamoDB state locking was added to prevent deployment conflicts during infrastructure changes.
+          </p>
+          <p>
+            This project helped reduce manual infrastructure management, improved deployment consistency, and created a more fault tolerant environment capable of handling server or Availability Zone failures.
+          </p>
+          <h4 class="project-subtitle">Key Benefits</h4>
+          <ul class="card-outcomes">
+            <li>Improved infrastructure availability across multiple AWS Availability Zones.</li>
+            <li>Reduced manual operational work through Terraform automation and Auto Scaling.</li>
+            <li>Increased security by isolating application servers in private subnets.</li>
+            <li>Prevented Terraform deployment conflicts using remote state locking.</li>
+            <li>Improved infrastructure reliability by removing single points of failure.</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://medium.com/@RealKingHubs/mastering-aws-infrastructure-a-journey-through-terraform-high-availability-b3294618e8db" target="_blank" rel="noopener" class="link-accent">Read Article &rarr;</a>
+            <a href="https://github.com/RealKingHubs/-month-one-assessment/tree/main/terraform-assessment" target="_blank" rel="noopener" class="link-muted"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="false">
+          Expand Project
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </article>
+
+      <article class="project-card project-card-expandable" data-tags="containers,backend">
+        <div class="card-header">
+          <i class="fas fa-screwdriver-wrench card-icon"></i>
+        </div>
+        <h3>Containerized Golang API Deployment with Docker and Kubernetes</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/Golang-kind-cluster-created.png" alt="Containerized Golang API deployment architecture preview" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          Containerized and deployed a Golang backend application with MongoDB using Docker, Docker Compose, and Kubernetes to improve deployment consistency, scalability, and environment management.
+        </p>
+        <div class="card-stack">
+          <span>Golang</span><span>Docker</span><span>Docker Compose</span><span>Kubernetes</span><span>Kind</span><span>MongoDB</span><span>YAML</span><span>Bash Scripting</span>
+        </div>
+        <div class="project-details">
+          <p>
+            The application was previously intended to run directly on servers, which made deployments harder to manage and scale. I modernized the setup by creating a containerized workflow for local development and a Kubernetes deployment for orchestration and service management.
+          </p>
+          <p>
+            For local development, I built a multi stage Dockerfile to reduce image size and improve security by running the application as a non root user. I used Docker Compose to manage the backend API and MongoDB services together, including persistent storage, environment variable management, automatic restarts, and internal container networking.
+          </p>
+          <p>
+            To simulate a production style environment, I deployed the application to a local Kubernetes cluster using Kind.
+          </p>
+          <ul class="card-outcomes">
+            <li>MongoDB deployment with persistent storage</li>
+            <li>Backend deployment with multiple replicas</li>
+            <li>ConfigMaps and Secrets for configuration management</li>
+            <li>Liveness and readiness probes for health monitoring</li>
+            <li>Services for internal communication</li>
+            <li>Ingress configuration for external access routing</li>
+          </ul>
+          <p>
+            I also created deployment and cleanup scripts to automate container builds and Kubernetes operations, making the workflow faster and easier to manage.
+          </p>
+          <p>
+            This project improved my understanding of container orchestration, Kubernetes networking, deployment automation, and managing stateful applications inside containerized environments.
+          </p>
+          <h4 class="project-subtitle">Key Benefits</h4>
+          <ul class="card-outcomes">
+            <li>Simplified local development using Docker Compose</li>
+            <li>Improved deployment consistency across environments</li>
+            <li>Added scalability through Kubernetes replica management</li>
+            <li>Improved application reliability using health checks and self healing deployments</li>
+            <li>Reduced manual deployment work with automation scripts</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://medium.com/@RealKingHubs/how-i-containerized-a-go-app-without-losing-my-mind-or-breaking-the-code-0096c08619fc" target="_blank" rel="noopener" class="link-accent">Read Article &rarr;</a>
+            <a href="https://github.com/RealKingHubs/starttech-application/tree/main/Container-Assessment" target="_blank" rel="noopener" class="link-muted"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="false">
+          Expand Project
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </article>
+
+      <article class="project-card project-card-expandable" data-tags="aws">
+        <div class="card-header">
+          <i class="fas fa-chart-line card-icon"></i>
+        </div>
+        <h3>Cloud Observability: Enterprise AWS Monitoring & SNS Alerting (Coming Soon)</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/demo-placeholder.svg" alt="Demo placeholder for AWS monitoring and alerting" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          End-to-end cloud monitoring and observability using Amazon CloudWatch, SNS topics, and AWS Lambda to deliver real-time system health alerts directly to Slack.
+        </p>
+        <div class="card-stack">
+          <span>CloudWatch</span><span>SNS</span><span>Lambda</span><span>Python</span>
+        </div>
+        <div class="project-details">
+          <p>
+            End-to-end observability for a multi-service AWS environment with CloudWatch dashboards,
+            SNS alarms, and a Lambda function posting alerts to Slack automatically.
+          </p>
+          <h4 class="project-subtitle">Planned Benefits</h4>
+          <ul class="card-outcomes">
+            <li>Real-time Slack alerts via Lambda</li>
+            <li>Custom CloudWatch dashboards</li>
+            <li>Sub-minute alert latency</li>
+          </ul>
+          <div class="card-links">
+            <span class="link-accent">Read Article →</span>
+            <span class="link-muted"><i class="fab fa-github"></i> GitHub</span>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="false">
+          Expand Project
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </article>
+
+      <article class="project-card project-card-expandable" data-tags="aws,linux">
+        <div class="card-header">
+          <i class="fas fa-server card-icon"></i>
+        </div>
+        <h3>Infrastructure Control: Bash-Driven Linux Server Automation (Coming Soon)</h3>
+        <div class="project-visual-frame">
+          <img src="../assets/projects/demo-placeholder.svg" alt="Demo placeholder for Linux server automation" class="project-img zoomable-img" loading="lazy" decoding="async" />
+        </div>
+        <p class="project-lead">
+          SRE-focused systems automation using shell scripting to handle zero-manual server setup, automated cron backups to encrypted S3 buckets, and proactive disk threshold alerts.
+        </p>
+        <div class="card-stack">
+          <span>Bash</span><span>Linux</span><span>S3</span><span>AWS CLI</span>
+        </div>
+        <div class="project-details">
+          <p>
+            Production Bash scripts for server setup, log rotation, disk monitoring, user provisioning,
+            and scheduled encrypted S3 backups via cron.
+          </p>
+          <h4 class="project-subtitle">Planned Benefits</h4>
+          <ul class="card-outcomes">
+            <li>S3-encrypted scheduled backups</li>
+            <li>Disk threshold alerting</li>
+            <li>Zero manual server ops</li>
+          </ul>
+          <div class="card-links">
+            <span class="link-accent">Read Article →</span>
+            <span class="link-muted"><i class="fab fa-github"></i> GitHub</span>
+          </div>
+        </div>
+        <button class="project-toggle-btn" type="button" aria-expanded="false">
+          Expand Project
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </article>
+    </div>
+  </section>
+
+  <div id="imgModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg" alt="Project preview" />
+  </div>
+
+    <footer>
+    <div class="site-footer-main">
+      <div class="site-footer-brand">
+        <a href="../index.html#home" class="site-footer-logo">
+          <i class="fas fa-globe-africa"></i>
+          <span>RealKingHubs</span>
+        </a>
+        <p class="site-footer-copy">
+          Welcome to my cloud engineering portfolio. I build secure AWS infrastructure,
+          CI/CD pipelines, and automation-focused systems designed for real-world delivery.
+        </p>
+      </div>
+
+      <div class="site-footer-column">
+        <h3>Info</h3>
+        <div class="site-footer-links">
+          <a href="./project.html">Projects</a>
+          <a href="./architecture.html">Architecture</a>
+          <a href="./contact.html">Contact</a>
+          <a href="https://github.com/RealKingHubs" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://medium.com/@RealKingHubs" target="_blank" rel="noopener">Medium</a>
+        </div>
+      </div>
+
+      <div class="site-footer-column">
+        <h3>Contact me</h3>
+        <div class="site-footer-contact">
+          <p><i class="fas fa-location-dot"></i> Ogun, Nigeria</p>
+          <a href="tel:+2349135025695"><i class="fas fa-square-phone"></i> Phone: +234 913 502 5695</a>
+          <a href="mailto:odokingsleyu@gmail.com"><i class="fas fa-envelope"></i> odokingsleyu@gmail.com</a>
+        </div>
+
+        <p class="site-footer-social-title">Follow me</p>
+        <div class="site-footer-social">
+          <a href="https://github.com/RealKingHubs" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/kingsley-odo-8b81a6369/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://x.com/KingsleyOd93772" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://medium.com/@RealKingHubs" target="_blank" rel="noopener" aria-label="Medium"><i class="fab fa-medium-m"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer-bottom">
+      <p>&copy; <span id="year"></span>. All Rights Reserved | Design by <a href="https://realkinghubs.netlify.app">RealKingHubs</a></p>
+    </div>
+  </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="../Jsfiles/script.js" defer></script>
+</body>
+</html>
+

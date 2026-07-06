@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Architecture diagrams and infrastructure breakdowns for AWS, CI/CD, Terraform, and secure cloud deployments." />
+  <title>Architecture | RealKingHubs</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../cssfile/style.css" />
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <header id="header">
+    <nav class="navbar">
+      <div class="logo"><a href="https://realkinghubs.netlify.app">RealKi<span>ngHubs</span></a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="./project.html">Projects</a></li>
+        <li><a href="./architecture.html">Architecture</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+  <section class="page-hero page-hero-architecture">
+    <div class="page-hero-inner">
+      <p class="page-hero-tag">Infrastructure Visuals</p>
+      <h1>Infrastructure designs behind each cloud and DevOps project.</h1>
+      <p class="page-hero-copy">
+        Infrastructure designs covering AWS, CI/CD, and high availability.
+      </p>
+      <div class="page-hero-actions">
+        <a href="#architecture-library" class="btn primary">Browse Designs</a>
+        <a href="./contact.html" class="btn secondary">Discuss a Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture-library" class="architecture-section">
+    <h1 class="section-title">Cloud Architecture Designs</h1>
+
+    <div class="architecture-grid">
+      <div class="arch-card">
+        <img
+          src="../assets/architecture/AWS 3-Tier Architecture_Techcorp.png"
+          alt="AWS 3-tier architecture"
+          class="arch-img zoomable-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="arch-card-body">
+          <h3>AWS Multi-Tier Infrastructure: High-Availability Web Application</h3>
+          <div class="card-links">
+            <span class="btn primary" style="padding: 8px 16px; font-size: 13px; margin-top: 10px; cursor: default;"><i class="fab fa-github"></i> Coming Soon</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-card">
+        <img
+          src="../assets/architecture/AWS multi-AZ VPC Auto-Scaling diagram.png"
+          alt="AWS 3-tier auto-scaling architecture"
+          class="arch-img zoomable-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="arch-card-body">
+          <h3>Scalable & Resilient AWS Architecture: Terraform Multi-AZ Setup</h3>
+          <div class="card-links">
+            <a href="https://github.com/RealKingHubs/Terraform-AWS-VPC-ALB-Auto-Scaling.git" target="_blank" rel="noopener" class="btn primary" style="padding: 8px 16px; font-size: 13px; margin-top: 10px;"><i class="fab fa-github"></i> GitHub Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-card">
+        <img
+          src="../assets/architecture/S3_DynamoDB.png"
+          alt="Serverless architecture concept"
+          class="arch-img zoomable-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="arch-card-body">
+          <h3>Event-Driven Microservices: Serverless AWS Architecture (Coming Soon)</h3>
+          <div class="card-links">
+            <span class="btn primary" style="padding: 8px 16px; font-size: 13px; margin-top: 10px; cursor: default;"><i class="fab fa-github"></i> Coming Soon</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-card">
+        <img
+          src="../assets/architecture/ECS_CICD_Pipeline.png"
+          alt="Zero-secret ECS CI/CD pipeline"
+          class="arch-img zoomable-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="arch-card-body">
+          <h3>Automated DevSecOps Pipeline: GitHub Actions ECS CI/CD Flow</h3>
+          <div class="card-links">
+            <a href="https://github.com/RealKingHubs/CICD-Automation-Pipeline.git" target="_blank" rel="noopener" class="btn primary" style="padding: 8px 16px; font-size: 13px; margin-top: 10px;"><i class="fab fa-github"></i> GitHub Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-card">
+        <img
+          src="../assets/architecture/Secure_HA_AWS_Web_Architecture.png"
+          alt="Secure high-availability AWS web architecture"
+          class="arch-img zoomable-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="arch-card-body">
+          <h3>Secure Multi-AZ App Hosting: Ansible Automated Web Architecture</h3>
+          <div class="card-links">
+            <a href="https://github.com/RealKingHubs/aws-ansible-secure-web-deployment.git" target="_blank" rel="noopener" class="btn primary" style="padding: 8px 16px; font-size: 13px; margin-top: 10px;"><i class="fab fa-github"></i> GitHub Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-card">
+        <img
+          src="../assets/architecture/mongo-db-much-to-do.png"
+          alt="Golang API Deployment with Docker and Kubernetes"
+          class="arch-img zoomable-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="arch-card-body">
+          <h3>Containerized Golang API Deployment with Docker and Kubernetes</h3>
+          <div class="card-links">
+            <span class="btn primary" style="padding: 8px 16px; font-size: 13px; margin-top: 10px; cursor: default;"><i class="fab fa-github"></i> Coming Soon</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="imgModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg" alt="Architecture diagram" />
+  </div>
+
+    <footer>
+    <div class="site-footer-main">
+      <div class="site-footer-brand">
+        <a href="../index.html#home" class="site-footer-logo">
+          <i class="fas fa-globe-africa"></i>
+          <span>RealKingHubs</span>
+        </a>
+        <p class="site-footer-copy">
+          Welcome to my cloud engineering portfolio. I build secure AWS infrastructure,
+          CI/CD pipelines, and automation-focused systems designed for real-world delivery.
+        </p>
+      </div>
+
+      <div class="site-footer-column">
+        <h3>Info</h3>
+        <div class="site-footer-links">
+          <a href="./project.html">Projects</a>
+          <a href="./architecture.html">Architecture</a>
+          <a href="./contact.html">Contact</a>
+          <a href="https://github.com/RealKingHubs" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://medium.com/@RealKingHubs" target="_blank" rel="noopener">Medium</a>
+        </div>
+      </div>
+
+      <div class="site-footer-column">
+        <h3>Contact me</h3>
+        <div class="site-footer-contact">
+          <p><i class="fas fa-location-dot"></i> Ogun, Nigeria</p>
+          <a href="tel:+2349135025695"><i class="fas fa-square-phone"></i> Phone: +234 913 502 5695</a>
+          <a href="mailto:odokingsleyu@gmail.com"><i class="fas fa-envelope"></i> odokingsleyu@gmail.com</a>
+        </div>
+
+        <p class="site-footer-social-title">Follow me</p>
+        <div class="site-footer-social">
+          <a href="https://github.com/RealKingHubs" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/kingsley-odo-8b81a6369/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://x.com/KingsleyOd93772" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://medium.com/@RealKingHubs" target="_blank" rel="noopener" aria-label="Medium"><i class="fab fa-medium-m"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer-bottom">
+      <p>&copy; <span id="year"></span>. All Rights Reserved | Design by <a href="https://realkinghubs.netlify.app">RealKingHubs</a></p>
+    </div>
+  </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="../Jsfiles/script.js" defer></script>
+</body>
+</html>
+

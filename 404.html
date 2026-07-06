@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Infrastructure Route Not Found | RealKingHubs</title>
+    <style>
+        /* Base Styling aligning with RealKingHubs Theme */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a; /* Dark slate background matching DevOps aesthetic */
+            color: #e2e8f0;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header Navigation Styles */
+        header {
+            background-color: #1e293b;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #334155;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.25rem;
+            color: #38bdf8; /* AWS/Cloud Blue Accent */
+            text-decoration: none;
+        }
+
+        nav a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* 404 Error Content Box */
+        .error-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* Terminal Window Concept */
+        .terminal-box {
+            background-color: #020617;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .terminal-header {
+            color: #ef4444; /* Warning Red */
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .terminal-text {
+            font-family: 'Courier New', Courier, monospace;
+            color: #10b981; /* Terminal Green */
+            line-height: 1.6;
+        }
+
+        .error-code {
+            color: #f59e0b; /* Amber Alert */
+        }
+
+        /* Call To Action Buttons */
+        .btn-container {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #0ea5e9;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #94a3b8;
+            border: 1px solid #475569;
+        }
+
+        .btn-secondary:hover {
+            background-color: #1e293b;
+            color: #e2e8f0;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.875rem;
+            color: #64748b;
+            border-top: 1px solid #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation matching RealKingHubs main navbar -->
+    <header>
+        <a href="/" class="logo">RealKingHubs</a>
+        <nav>
+            <a href="./index.html#home">Home</a>
+            <a href="./pages/project.html">Projects</a>
+            <a href="./pages/architecture.html">Architecture</a>
+            <a href="./pages/contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Error Content Main Box -->
+    <div class="error-container">
+        <div class="terminal-box">
+            <h1 class="terminal-header">⚠️ [ERROR] HTTP_STATUS_404</h1>
+            <div class="terminal-text">
+                <p>$ cloud-env --locate-route</p>
+                <p class="error-code">> Error: Target infrastructure subpath does not exist.</p>
+                <p>> Status: Requested URI deployment dropped or unmapped.</p>
+                <p>> Action: Reroute traffic back to the primary environment.</p>
+            </div>
+        </div>
+
+        <div class="btn-container">
+            <a href="./index.html" class="btn">Return to Base</a>
+            <a href="./pages/contact.html" class="btn btn-secondary">Report Issue</a>
+        </div>
+    </div>
+
+    <!-- Footer matching RealKingHubs styling -->
+    <footer>
+        <p>© 2026 RealKingHubs. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
